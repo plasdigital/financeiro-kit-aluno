@@ -33,10 +33,11 @@ São dois sites diferentes, e é aqui que quase todo mundo se perde:
 | 2.4 | Deixar o conector **MeuPluggy** na sua lista de conectores, abrir a aplicação, clicar em **"Ir para Demo"** e conectar com **MeuPluggy**. Repita **uma vez por banco** conectado no passo 2.1 | dashboard → Demo | cada banco aparece no Demo |
 | 2.5 | Em cada banco do Demo, abrir o menu de **três pontos** (canto superior direito) e clicar em **"Copiar Item ID"** | Demo | um itemId por banco, anotado |
 
-> ⚠️ **Faça o passo 2.4 nos primeiros 15 dias.** Criar a conta no dashboard abre um período de
-> teste de 15 dias, e é só dentro dele que dá para ligar o Meu Pluggy à sua aplicação. Depois que
-> o teste acaba, o que já foi ligado continua sincronizando, mas a lista de bancos não muda mais.
-> Por isso a regra é **conectar todos os bancos no 2.1 antes de fazer o 2.4**.
+> ℹ️ **O aviso de "15 dias de teste" do dashboard não vale para o Meu Pluggy.** O uso pessoal pelo
+> Meu Pluggy é gratuito e não expira com o teste: o que você ligou continua sincronizando, e dá para
+> ligar banco novo depois. Para isso, conecte o banco no 2.1 e repita o 2.4 e o 2.5 para ele.
+> No 2.4, escolha sempre **MeuPluggy**, e não o nome do seu banco: o conector direto do banco é do
+> plano pago.
 
 **O itemId é por banco, não por conta.** Um Nubank com conta e cartão é um itemId só, e a
 sincronização descobre sozinha as contas que existem dentro dele.

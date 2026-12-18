@@ -139,7 +139,7 @@ Troque `<PASTA>` pelo caminho absoluto desta pasta. Mostre a linha e o horário 
 | `/auth de <titular> falhou: 401` ou `403` | Client ID/Secret errado, de outra aplicação, ou com espaço colado | copiar de novo do dashboard.pluggy.ai |
 | `GET /items/... 404` | o itemId não pertence a esta aplicação | "Ir para Demo" da **mesma** aplicação → "Copiar Item ID" |
 | item `LOGIN_ERROR`, `OUTDATED` ou `WAITING_USER_INPUT` | consentimento vencido ou o banco pediu nova autorização | o dono reconecta o banco no meu.pluggy.ai |
-| o banco não aparece no "Ir para Demo" | passou o teste de 15 dias do dashboard, ou o conector MeuPluggy não está na lista | conferir os conectores; se o teste acabou, falar com o suporte do Pluggy |
+| o banco não aparece no "Ir para Demo" | o banco ainda não foi conectado no meu.pluggy.ai, ou o conector MeuPluggy não está na lista. O fim do teste de 15 dias não é a causa: o Meu Pluggy não expira com ele | conectar o banco no meu.pluggy.ai, conferir os conectores e repetir o passo 2.4 do COMECE-AQUI; se continuar, falar com o suporte do Meu Pluggy |
 | `GET /v2/transactions ... 400` | parâmetro que a v2 recusa (`from`, `to`, `pageSize`) | o `lib/pluggy.mjs` já usa só `dateFrom`/`dateTo` e o cursor `next`; não acrescente outros |
 | `SUPABASE_DB_URL não encontrada` | falta o `.env.local` na raiz, ou o nome da variável está errado | COMECE-AQUI, passo 4 |
 | `password authentication failed` | a senha do banco está errada, ou o `[YOUR-PASSWORD]` ficou no texto | trocar pela senha do passo 3.1 (ou redefinir em Database Settings) |
